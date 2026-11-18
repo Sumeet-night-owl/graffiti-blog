@@ -1,5 +1,7 @@
 # Brand design: instructions for the teammate
 
+> **Brand applied 2026-11-04 (c72c4aa).** The decisions now live in BLOG-0005; the rules below still apply to every design change. The intro's "neutral placeholder" describes the blog before that commit. Use the prompts for future design changes, each in its own pull request. Moved from the root `teammate_instructions.md` (GRA-197).
+
 The blog works today, but its styling is a neutral placeholder. Your job is to apply the Graffiti brand from Figma: colors, fonts, spacing, pictures, the default social image, the favicon, and the code-block theme.
 
 Below are copy-paste prompts for **Claude Code**. Run them one at a time, from the repo root (`graffiti-blog/`). Each prompt asks Claude Code to inspect the code and propose a plan first, so review and approve each plan before it makes changes.

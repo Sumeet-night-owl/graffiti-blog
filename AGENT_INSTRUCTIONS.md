@@ -20,7 +20,7 @@ Read these yourself when needed. Never ask the writer to read them.
 | --- | --- |
 | `templates/post-template.md` | Every new post. Copy it; it lists every frontmatter field. |
 | `CONTRIBUTING.md` | The full publishing rules, and the **Common errors and how to fix them** table for when a check fails. |
-| `teammate_instructions.md` | **Only** if the writer asks for brand or design work (colors, fonts, logo, favicon, social image, code theme). Follow its prompts, including the rule to propose a plan and get approval first. Never mix design changes into a post's pull request. |
+| `docs/runbooks/brand-design.md` | **Only** if the writer asks for brand or design work (colors, fonts, logo, favicon, social image, code theme). Follow its prompts, including the rule to propose a plan and get approval first. Never mix design changes into a post's pull request. |
 
 ## Hard rules
 
