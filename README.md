@@ -37,6 +37,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the writer workflow. Start new posts 
 
 Pull requests into `main` run `.github/workflows/pr-checks.yml`. Its job, **Validate blog**, runs these steps in order: `npm ci`, post file check, image size check, `npm run check`, `npm run build`, and `npm run check:links`.
 
+## Docs
+
+Decisions (ADRs), gotchas, debt and runbooks for changing the blog itself are in [docs/](docs/README.md). Agents read [CLAUDE.md](CLAUDE.md).
+
 ## Project structure
 
 ```
